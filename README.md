@@ -1,148 +1,54 @@
-<div align="center">
-  
-# Hi there, I'm **Rudra Pratap Singh** 👋
+[![Portfolio · Explore my work](https://img.shields.io/badge/PORTFOLIO-Explore%20my%20work-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://rudrr-portfolio.vercel.app/#top)
 
-### 💻 Developer | 🤖 AI Systems | 🎨 Creative Technologist
+# Rudra Pratap Singh
 
-[![GitHub followers](https://img.shields.io/github/followers/Rudra-rps?style=social)](https://github.com/Rudra-rps)
-[![LinkedIn](https://img.shields.io/badge/-Connect-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/rudra-pratap-singh-4471b9350/)
+## About
 
-</div>
+**B.Tech, Industrial Internet of Things (IIoT)** · Vivekananda Institute of Professional Studies · 2024–2028
 
----
+I build practical software across backend systems, AI, and IoT. My interests include backend engineering, distributed systems, Go, and AI engineering. I contribute to open source, including work across OWASP repositories.
 
-<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rudra-rps&layout=compact&theme=tokyonight&hide_border=true" width="42%" />
+## Open Source & Experience
 
-### 🚀 What I Do
+### OWASP BLT · Engineer Intern
+**May 2026 – August 25, 2026**
 
-I build **scalable systems**, experiment with **multi-agent simulations**, and convert ambitious ideas into real, functional products.
+Selected among the top GSoC proposal candidates at OWASP BLT and invited to continue development through an internship. Contributed **8 merged pull requests across OWASP repositories**.
 
-**Core Focus Areas:**
-- 🏗️ Backend Engineering & Distributed Systems
-- 🤖 AI Pipelines & Agent Frameworks  
-- 💰 Fintech Simulations & Trading Systems
-- ⚡ Rapid Prototyping & Product Development
+- Built a PR Readiness Checker with Cloudflare Workers, Cloudflare D1, Python, and JavaScript.
+- Worked on backend infrastructure and deployment for BLT-HackerHouse.
 
----
+**Projects**
 
-## 🔥 About Me
+- [BLT PR Readiness Checker](https://leaf.owaspblt.org/) — Evaluates pull-request readiness using CI status, review activity, response times, and unresolved conversations.
+- [BLT-HackerHouse](https://hackerhouse.owaspblt.org/landing) — Open-source contributor intelligence and collaboration platform. Worked on backend infrastructure, Cloudflare deployment, event-driven architecture, and data integration workflows.
 
-```javascript
-const rudra = {
-  location: "Gurgaon, India 🇮🇳",
-  currentFocus: "Building AI-powered systems & scalable backends",
-  learning: ["Distributed Systems", "Advanced Go Patterns", "LLM Orchestration"],
-  philosophy: "Ship fast, break things, iterate aggressively",
-  askMeAbout: ["Backend Architecture", "AI Agents", "Fintech", "System Design"]
-};
-```
+### Product Manager Intern · UP N RUNNING
+**January 2026 – February 2026**
 
-**What I'm Working On:**
-- 🔨 Engineering backend systems, AI/agent frameworks, and simulation platforms  
-- 🛠️ Building with Go, Python, FastAPI, SQLAlchemy, and event-driven architectures  
-- 📈 Exploring fintech, crypto, algorithms, and distributed systems  
-- 🚢 Shipping MVPs and converting ideas into production-ready solutions
+Worked on Socioverse, an AI-powered Instagram growth platform covering viral content analysis, AI script generation, automated DMs, and lead capture.
 
----
+### Undergraduate Researcher · VIPS
+**2026 – Present**
 
-## 🛠 Tech Stack
+Researching an edge-computing DJ booth monitoring system for sound compliance using privacy-conscious spatial sensing and local processing.
 
-### **Languages**
+## Featured Projects
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-005C84?style=for-the-badge&logo=postgresql&logoColor=white)
+<table>
+  <tr>
+    <td align="center"><a href="https://www.youtube.com/watch?v=fzBlDgppzFU"><img src="https://img.youtube.com/vi/fzBlDgppzFU/hqdefault.jpg" width="360" alt="Civitas video thumbnail"></a><br><strong>Civitas</strong> · <a href="https://www.youtube.com/watch?v=fzBlDgppzFU">Watch video</a></td>
+    <td align="center"><a href="https://www.youtube.com/watch?v=YKT_zzk6giM"><img src="https://img.youtube.com/vi/YKT_zzk6giM/hqdefault.jpg" width="360" alt="Black swan Sentinel Pitch video thumbnail"></a><br><strong>Black swan Sentinel Pitch</strong> · <a href="https://www.youtube.com/watch?v=YKT_zzk6giM">Watch video</a></td>
+  </tr>
+</table>
 
-### **Frameworks & Tools**
+## Technical Skills
 
-![FastAPI](https://img.shields.io/badge/FastAPI-05998B?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/Postgres-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+- **Languages:** Go, Python, JavaScript, SQL
+- **Databases:** PostgreSQL, Redis, Neo4j, Cloudflare D1
+- **Infrastructure & tools:** Cloudflare Workers, Docker, Git, GitHub, GitLab
+- **Engineering:** Distributed systems, event-driven architecture, system design, AI agents, LangGraph, LiteLLM
 
-### **Cloud & DevOps**
+## Connect
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-## 🎯 Featured Projects
-
-> **Coming Soon** – Check back for highlights of my best work, or explore [my repositories](https://github.com/Rudra-rps?tab=repositories)
-
----
-
-## 🎧 Beyond Code
-
-Outside tech, I actively pursue creative and mechanical passions that shape my approach to engineering:
-
-| 🎵 **Music Production** | 📸 **Photography** | 🏎️ **Automobiles** |
-|---|---|---|
-| Sound design, recreating songs, vocoders, sampling | Portraits, street shots, composition & color gradients | Performance cars, engineering, motorsport, vehicle design |
-
-*These interests heavily influence my design thinking, aesthetics, and problem-solving approach.*
-
----
-
-## 💡 Fun Facts
-
-- ⚡ I believe in **shipping > perfection** – iteration beats procrastination
-- 🌙 Most productive during late-night coding sessions
-- 🎮 Love optimizing systems like I optimize gameplay strategies
-- 📚 Currently reading about distributed systems and financial markets
-
----
-
-## 📊 GitHub Insights
-
-<div align="center">
-  
-<img src="https://github-readme-stats.vercel.app/api?username=Rudra-rps&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Rudra-rps&theme=tokyonight&hide_border=true" width="49%" />
-
-</div>
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-  
-[![trophy](https://github-profile-trophy.vercel.app/?username=Rudra-rps&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
-### 📈 Contribution Activity
-
-<div align="center">
-
-[![Rudra's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Rudra-rps&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-**Open to collaborating on interesting projects, discussing tech, or just chatting about cars and music!**
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:2005rudrapratapsingh@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rudra-pratap-singh-4471b9350/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/Rudraps_2005)
-
-</div>
-
----
-
-<div align="center">
-  
-**✨ "Build fast. Ship faster. Iterate always." ✨**
-
-![Profile Views](https://komarev.com/ghpvc/?username=Rudra-rps&color=blueviolet&style=flat-square)
-
-</div>
-
+[Email](mailto:2005rudrapratapsingh@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rudra-pratap-singh-4471b9350/) · [X](https://x.com/Rudraps_2005) · [GitHub](https://github.com/Rudra-rps)
