@@ -4,9 +4,18 @@
 
 ## About
 
-**B.Tech, Industrial Internet of Things (IIoT)** · Vivekananda Institute of Professional Studies · 2024–2028
+```text
+$ whoami
+Rudra Pratap Singh · IIoT undergraduate @ VIPS (2024–2028)
 
-I build practical software across backend systems, AI, and IoT. My interests include backend engineering, distributed systems, Go, and AI engineering. I contribute to open source, including work across OWASP repositories.
+$ focus
+Backend engineering · distributed systems · Go · AI · IoT
+
+$ building
+Practical software, backend infrastructure, and AI-powered systems
+```
+
+Open-source contributor with experience across OWASP repositories.
 
 ## Open Source & Experience
 
@@ -22,6 +31,12 @@ Selected among the top GSoC proposal candidates at OWASP BLT and invited to cont
 
 - [BLT PR Readiness Checker](https://leaf.owaspblt.org/) — Evaluates pull-request readiness using CI status, review activity, response times, and unresolved conversations.
 - [BLT-HackerHouse](https://hackerhouse.owaspblt.org/landing) — Open-source contributor intelligence and collaboration platform. Worked on backend infrastructure, Cloudflare deployment, event-driven architecture, and data integration workflows.
+
+### Freelance Engagement · Corporate Hierarchy Solutions
+
+Identified an opportunity to digitize operations at a recruitment firm handling IT and non-IT hiring. Proposed an end-to-end solution spanning a corporate website, recruitment management CRM, and AI voice agents for candidate screening, interview scheduling, follow-ups, and client communication.
+
+Defined business requirements and solution architecture, estimated development costs, and structured the commercial proposal.
 
 ### Product Manager Intern · UP N RUNNING
 **January 2026 – February 2026**
